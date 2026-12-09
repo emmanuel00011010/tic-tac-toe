@@ -34,7 +34,7 @@ export default function Main() {
     console.log(tie)
 
     const callCells = cell.map((item, index) => 
-        <button id={index} key={index} onClick={() => playerTurn(index)} disabled={item.isOccupied ? "disable" : null}>{item.value}</button>
+        <button id={index} key={index} onClick={() => playerTurn(index)} disabled={item.isOccupied || winner ? "disable" : null}>{item.value}</button>
     )
 
     function playerTurn(cellId) {
