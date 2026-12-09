@@ -79,11 +79,8 @@ export default function Main() {
     
     return (
         <main>
-<<<<<<< HEAD
             {player %2 === 0 ? <section className="player1-turn">Player 1 turn - X</section> : <section className="player2-turn">Player 2 turn - O</section>}
-=======
-            {player %2 === 0 ? <section className="player1-turn">Player 1 turn - X</section> : <section className="player2-turn">Player 2 turn - X</section>}
->>>>>>> 53e25ee3b34700fc819c1942f8e3bbeb059e9b6b
+
             <section className="board-container">
                 {callCells}
             </section>
