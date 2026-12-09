@@ -70,6 +70,23 @@ button.new-game {
   color: var(--light-red);
 }
 
-#text {
-  display: none;
+.player1-turn,
+.player2-turn {
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 5px;git remote add origin https://github.com/
+  width: 100%;
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem;
+}
+
+
+.player1-turn{
+  color: var(--light-red);
+}
+
+.player2-turn {
+  color: var(--sky-blue);
 }
