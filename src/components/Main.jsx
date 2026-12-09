@@ -78,7 +78,7 @@ export default function Main() {
     
     return (
         <main>
-            {player %2 === 0 ? <section>Player 2 turn - X</section> : <section>Player 1 turn - X</section>}
+            {player %2 === 0 ? <section>Player 1 turn - X</section> : <section>Player 2 turn - X</section>}
             <section className="board-container">
                 {callCells}
             </section>
