@@ -73,11 +73,13 @@ export default function Main() {
             ...item, value: "", isOccupied: false
         })))
         setWinner("")
+        setPlayer(0)
     }
 
     
     return (
         <main>
+            {player %2 === 0 ? <section className="player1-turn">Player 1 turn - X</section> : <section className="player2-turn">Player 2 turn - O</section>}
             <section className="board-container">
                 {callCells}
             </section>
