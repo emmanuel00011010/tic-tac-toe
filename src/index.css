@@ -70,10 +70,6 @@ button.new-game {
   color: var(--light-red);
 }
 
-#text {
-  display: none;
-}
-
 .player1-turn,
 .player2-turn {
   display: block;
